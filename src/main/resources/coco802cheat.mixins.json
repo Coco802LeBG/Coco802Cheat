@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.coco802.cheat.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinGameRenderer",
+    "MixinLocalPlayer",
+    "MixinLevelRenderer",
+    "MixinAbstractClientPlayer",
+    "MixinPlayer",
+    "MixinLivingEntity"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

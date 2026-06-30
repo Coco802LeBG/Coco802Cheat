@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "coco802cheat",
+  "version": "${version}",
+  "name": "Coco802 Cheat",
+  "description": "Coco802 Cheat — Combat, Movement, World and Automation hacks.",
+  "authors": ["Coco802"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.coco802.cheat.Coco802CheatClient"
+    ]
+  },
+  "mixins": [
+    "coco802cheat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
